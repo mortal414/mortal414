@@ -14,4 +14,4 @@ I like experiments where I can test a model against an answer I actually know, r
 
 - [LLM Chess Lite](https://github.com/mortal414/llm-chess-lite-2) — A local chess playground with an editable prompt graph.
 - [Prompt System Framework](https://github.com/mortal414/prompt-system-framework) — A Python runner for prompt graphs, routing and loops.
-- [XController](https://github.com/mortal414/XController) — An older browser automation experiment (not a benchmark).
+- [XController](https://github.com/mortal414/XController) — An archived browser automation experiment (not a benchmark).
