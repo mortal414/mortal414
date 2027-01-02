@@ -15,4 +15,4 @@ Most of my game work lately has been in Arma Reforger.
 
 ## Earlier experiments
 
-- [Reforger Convoy Follower](https://github.com/mortal414/reforger-convoy-follower) — An unfinished convoy-following experiment; retired, no Workshop release.
+- [Reforger Convoy Follower](https://github.com/mortal414/reforger-convoy-follower) — An unfinished convoy-following experiment; archived, no Workshop release.
